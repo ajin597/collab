@@ -1,5 +1,4 @@
 import React, { Suspense, lazy } from 'react';
-import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import PositioningStrip from './components/PositioningStrip';
 import './App.css';
@@ -24,7 +23,6 @@ const SectionLoader = () => (
 function App() {
   return (
     <div className="app-container">
-      <Navbar />
       <Hero />
       <PositioningStrip />
       
